@@ -1,1 +1,2 @@
-# think-code-play
+# Think Code Play
+Modernized blog.
