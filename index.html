@@ -185,7 +185,7 @@ figure img{width:auto;max-width:100%;margin:0 auto}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
-</head>
+<!-- PWA --><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0f172a"><link rel="apple-touch-icon" href="/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Think Code"></head>
 <body>
 <div class="progress" id="progress"></div>
 <nav><div class="wrap nav-in">
@@ -943,5 +943,5 @@ renderChips();renderPosts();
 var m=location.hash.match(/#\/post\/([\w-]+)/);
 if(m)openPost(m[1]);
 </script>
-</body>
+<script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))}</script></body>
 </html>
